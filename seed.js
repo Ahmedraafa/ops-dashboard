@@ -4,7 +4,7 @@ import { openStore } from './src/store.js';
 
 const methods = ['cod', 'cod', 'cod', 'bacs'];
 const statuses = ['processing', 'processing', 'completed', 'processing', 'cancelled'];
-const amounts = [335, 520, 545, 455, 1150, 1700, 2290, 415, 1040, 1280, 780, 610];
+const amounts = [420, 610, 385, 1290, 750, 1980, 560, 340, 890, 1450, 670, 520];
 
 const store = openStore(process.env.OPS_DB || 'ops.db');
 const rows = [];

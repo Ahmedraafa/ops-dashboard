@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ops dashboard</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Ops dashboard</h1>
+    <p class="sub" id="range-label">Last 7 days</p>
+  </div>
+  <form class="range" id="range-form">
+    <input type="date" id="from" aria-label="From">
+    <input type="date" id="to" aria-label="To">
+    <button type="submit" class="btn">Show</button>
+  </form>
+</header>
+
+<section class="cards" id="cards"></section>
+
+<section class="panel">
+  <h2>Daily gross, split by payment</h2>
+  <div class="legend"><span class="key paid"></span> Paid <span class="key cod"></span> Cash on delivery</div>
+  <div id="chart" class="chart"></div>
+</section>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>Recent orders</h2>
+    <label class="import">Import CSV<input type="file" id="import" accept=".csv,text/csv" hidden></label>
+  </div>
+  <table class="orders">
+    <thead><tr><th>Order</th><th>When</th><th>Status</th><th>Payment</th><th class="num">Total</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="empty" id="empty" hidden>No orders in this range.</p>
+</section>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>
